@@ -1,4 +1,4 @@
-﻿# Hi, I'm Labhesh Shrimali 👋
+# Hi, I'm Labhesh Shrimali 👋
 
 ### B.Tech ICT @ Pandit Deendayal Energy University
 
@@ -47,6 +47,23 @@ A local-first full-stack application for practicing interviews and analyzing spe
 - Integration tests for the ML pipeline
 
 [View Repository](https://github.com/Labheshshrimali/AI-Mock-Interview-Coach)
+
+---
+
+### 📄 AI Resume Matcher
+
+An explainable AI-based platform for matching resumes with job descriptions using resume parsing, skill extraction and asynchronous processing.
+
+**Python · FastAPI · React · MongoDB · Apache Kafka**
+
+- Resume parsing and structured information extraction
+- Job description and resume management
+- Explainable resume-to-job matching
+- Kafka-based event-driven processing pipeline
+- MongoDB for storing resumes, jobs and matching results
+- REST APIs for resume processing and job matching
+
+[View Repository](https://github.com/Labheshshrimali/AI-Resume-Matcher)
 
 ---
 
